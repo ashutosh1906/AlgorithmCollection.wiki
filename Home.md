@@ -1,5 +1,5 @@
 Welcome to the AlgorithmCollection wiki!
-This goal of this project is to develop a repository of several algorithms that can be easily used as to seek algorithms as services. Moreover, users will be able to use these algorithms as black box.
+This goal of this project is to develop a repository of several algorithms that can be easily called as services. Moreover, we endeavor to offer a library/collection containing the implementation of beneficial algorithms.
 
 Currently, these repository contains these algorithms:
 # 1. Kernighan–Lin algorithm 
